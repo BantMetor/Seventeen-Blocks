@@ -6,26 +6,26 @@
 
 点击题名可单独阅读题面。想先独立做题，可以跳过下表的考点列。新题均有可编译的 C++17 参考程序、独立暴力和满规模数据生成器。[查看验证记录与复现方法](TESTING.md)。
 
-| 编号 | 难度 | 题面 | 来源 | 核心考点 | 解法 |
-| --- | ---: | --- | --- | --- | --- |
-| 最初 | 4.6 | [未来日记](01/README.md) | [P4119](https://www.luogu.com.cn/problem/P4119) | 等值合并、双层前缀选择 | [题解](01/solution.md) |
-| 第二 | 1.0 | [五彩斑斓的世界](02/README.md) | [P4117](https://www.luogu.com.cn/problem/P4117) | 势能分析、块内并查集 | [题解](02/solution.md) |
-| 第三 | 2.3 | [潮汐留下的坐标](03/README.md) | 补题 | 阈值折叠、位置矩 | [题解](03/solution.md) · [代码](03/std.cpp) |
-| 第四 | 2.8 | [天降之物](04/README.md) | [P5397](https://www.luogu.com.cn/problem/P5397) | 在线改名、局部距离矩阵 | [题解](04/solution.md) |
-| 第五 | 6.3 | [沿坡道寄出的信](05/README.md) | 补题 | 直线包络、斜率归并 | [题解](05/solution.md) · [代码](05/std.cpp) |
-| 第六 | 7.5 | [末日时在做什么？有没有空？可以来拯救吗？](06/README.md) | [P4118](https://www.luogu.com.cn/problem/P4118) | 最大子段和、凸包合并 | [题解](06/solution.md) |
-| 第七 | 9.6 | [駄作](07/README.md) | [P5399](https://www.luogu.com.cn/problem/P5399) | 双边界树分块、距离贡献 | [题解](07/solution.md) |
-| 第八 | 3.4 | [钟楼的第八种回声](08/README.md) | 补题 | 树上莫队、票数选择 | [题解](08/solution.md) · [代码](08/std.cpp) |
-| 第九 | 6.7 | [两盏失约的灯](09/README.md) | 补题 | 时间分块、链表摘点、带权端点 | [题解](09/solution.md) · [代码](09/std.cpp) |
-| 第十 | 3.1 | [魔法少女网站](10/README.md) | [P6578](https://www.luogu.com.cn/problem/P6578) | 时间分块、亮串拼接 | [题解](10/solution.md) |
-| 十一 | 8.2 | [美好的每一天~ 不连续的存在](11/README.md) | [P6580](https://www.luogu.com.cn/problem/P6580) | 带权回滚莫队、启发式合并 | [题解](11/solution.md) |
-| 十二 | 4.3 | [会合于无名站](12/README.md) | 补题 | 轻重分治、动态内积 | [题解](12/solution.md) · [代码](12/std.cpp) |
-| 十三 | 8.6 | [Happy Sugar Life](13/README.md) | [P6579](https://www.luogu.com.cn/problem/P6579) | 矩形支配、分块差分 | [题解](13/solution.md) |
-| 十四 | 6.1 | [GOSICK](14/README.md) | [P5398](https://www.luogu.com.cn/problem/P5398) | 整除计数、二次离线 | [题解](14/solution.md) |
-| 十五 | 5.2 | [错位的星图](15/README.md) | 补题 | 双前缀移动、异或掩码 | [题解](15/solution.md) · [代码](15/std.cpp) |
-| 十六 | 5.7 | [独自亮着的窗](16/README.md) | 补题 | 回滚并查集、奇偶最优化 | [题解](16/solution.md) · [代码](16/std.cpp) |
-| 十七 | 7.9 | [雪线以北的两封信](17/README.md) | 补题 | 整前缀换根、虚树、二阶矩 | [题解](17/solution.md) · [代码](17/std.cpp) |
-| 最终 | 10.0 | [两棵树的断章](18/README.md) | 压轴 | 行列式、时间分块、点分治、虚树换根 | [题解](18/solution.md) · [代码](18/std.cpp) |
+| 编号 | 正式名 | 难度 | 题面 | 来源 | 核心考点 | 解法 |
+| --- | --- | ---: | --- | --- | --- | --- |
+| 最初 | 望月悲叹最初分块 | 4.6 | [未来日记](01/README.md) | [P4119](https://www.luogu.com.cn/problem/P4119) | 等值合并、双层前缀选择 | [题解](01/solution.md) |
+| 第二 | 突刺贯穿第二分块 | 1.0 | [五彩斑斓的世界](02/README.md) | [P4117](https://www.luogu.com.cn/problem/P4117) | 势能分析、块内并查集 | [题解](02/solution.md) |
+| 第三 | 潮退寻痕第三分块 | 2.3 | [潮汐留下的坐标](03/README.md) | 补题 | 阈值折叠、位置矩 | [题解](03/solution.md) · [代码](03/std.cpp) |
+| 第四 | 拭尽破净第四分块 | 2.8 | [天降之物](04/README.md) | [P5397](https://www.luogu.com.cn/problem/P5397) | 在线改名、局部距离矩阵 | [题解](04/solution.md) |
+| 第五 | 踏坡寄信第五分块 | 6.3 | [沿坡道寄出的信](05/README.md) | 补题 | 直线包络、斜率归并 | [题解](05/solution.md) · [代码](05/std.cpp) |
+| 第六 | 深潜循藏第六分块 | 7.5 | [末日时在做什么？有没有空？可以来拯救吗？](06/README.md) | [P4118](https://www.luogu.com.cn/problem/P4118) | 最大子段和、凸包合并 | [题解](06/solution.md) |
+| 第七 | 雕影量心第七分块 | 9.6 | [駄作](07/README.md) | [P5399](https://www.luogu.com.cn/problem/P5399) | 双边界树分块、距离贡献 | [题解](07/solution.md) |
+| 第八 | 叩钟听回第八分块 | 3.4 | [钟楼的第八种回声](08/README.md) | 补题 | 树上莫队、票数选择 | [题解](08/solution.md) · [代码](08/std.cpp) |
+| 第九 | 两灯失约第九分块 | 6.7 | [两盏失约的灯](09/README.md) | 补题 | 时间分块、链表摘点、带权端点 | [题解](09/solution.md) · [代码](09/std.cpp) |
+| 第十 | 循网寻迹第十分块 | 3.1 | [魔法少女网站](10/README.md) | [P6578](https://www.luogu.com.cn/problem/P6578) | 时间分块、亮串拼接 | [题解](10/solution.md) |
+| 十一 | 沉滞留驻十一分块 | 8.2 | [美好的每一天~ 不连续的存在](11/README.md) | [P6580](https://www.luogu.com.cn/problem/P6580) | 带权回滚莫队、启发式合并 | [题解](11/solution.md) |
+| 十二 | 并轨同归十二分块 | 4.3 | [会合于无名站](12/README.md) | 补题 | 轻重分治、动态内积 | [题解](12/solution.md) · [代码](12/std.cpp) |
+| 十三 | 蜜糖织梦十三分块 | 8.6 | [Happy Sugar Life](13/README.md) | [P6579](https://www.luogu.com.cn/problem/P6579) | 矩形支配、分块差分 | [题解](13/solution.md) |
+| 十四 | 点缀光辉十四分块 | 6.1 | [GOSICK](14/README.md) | [P5398](https://www.luogu.com.cn/problem/P5398) | 整除计数、二次离线 | [题解](14/solution.md) |
+| 十五 | 错星映图十五分块 | 5.2 | [错位的星图](15/README.md) | 补题 | 双前缀移动、异或掩码 | [题解](15/solution.md) · [代码](15/std.cpp) |
+| 十六 | 孤窗守夜十六分块 | 5.7 | [独自亮着的窗](16/README.md) | 补题 | 回滚并查集、奇偶最优化 | [题解](16/solution.md) · [代码](16/std.cpp) |
+| 十七 | 越雪传书十七分块 | 7.9 | [雪线以北的两封信](17/README.md) | 补题 | 整前缀换根、虚树、二阶矩 | [题解](17/solution.md) · [代码](17/std.cpp) |
+| 最终 | 双树裁章最终分块 | 10.0 | [两棵树的断章](18/README.md) | 压轴 | 行列式、时间分块、点分治、虚树换根 | [题解](18/solution.md) · [代码](18/std.cpp) |
 
 ## 四条对照练习路线
 
