@@ -17,7 +17,7 @@ python hard.py 十七
 [hard.py](hard.py) 用独立公式生成满规模输入和标准答案。最后一条命令会写入或覆盖当前目录的 17.in 和 17.out。第二个可选参数是种子，默认 17。下面的例子可在 PowerShell、Linux 或 macOS 中逐项比对。
 
 ```sh
-g++ -std=c++17 -O2 十七/std.cpp -o 17.exe
+g++ -std=c++17 -O2 17/std.cpp -o 17.exe
 python -c "import subprocess,pathlib as p; d=p.Path('17.in').read_bytes(); a=subprocess.check_output(['./17.exe'],input=d); assert a.split()==p.Path('17.out').read_bytes().split()"
 ```
 
@@ -56,15 +56,15 @@ Windows，Intel Core i5-1035G1，MinGW-w64 GCC 16.2.0，-std=c++17 -O2。八题�
 在仓库根目录运行以下命令。前两条会独立编译标程，最后一条会写入或覆盖当前目录的 chain.in 和 chain.out。
 
 ```sh
-python 最终/test.py --rounds 500 --stress 17
-python 最终/determinant.py
-python 最终/test.py --emit chain
+python 18/test.py --rounds 500 --stress 17
+python 18/determinant.py
+python 18/test.py --emit chain
 ```
 
 | 检验 | 规模 | 结果 |
 | --- | --- | --- |
-| [断边枚举](最终/test.py) | 题面样例与 500 组随机数据，n≤13 | 501 组逐项相同 |
-| [原定义验证](最终/determinant.py) | 上述数据中的 10 组，n≤5 | 枚举符号、消元与插值，和断边程序、标程三方一致 |
+| [断边枚举](18/test.py) | 题面样例与 500 组随机数据，n≤13 | 501 组逐项相同 |
+| [原定义验证](18/determinant.py) | 上述数据中的 10 组，n≤5 | 枚举符号、消元与插值，和断边程序、标程三方一致 |
 | 随机双树 | n=q=30000，种子 17 | 7.877 秒，输出 30000 项，模和 419414448 |
 | 双链公式 | n=q=30000，种子 17 | 5.007 秒，30000 项逐一核对通过 |
 

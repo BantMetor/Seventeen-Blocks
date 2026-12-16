@@ -7,11 +7,11 @@
 
 ## 题目
 
-有两棵点集均为 $\{1,\ldots,n\}$ 的无向树 $X,Y$。它们各有自己的边权，另有一列公共点权 $w_1,\ldots,w_n$。所有计算在有限域 $\mathbb F_{998244353}$ 中进行。
+有两棵点集均为 $\lbrace 1,\ldots,n\rbrace$ 的无向树 $X,Y$。它们各有自己的边权，另有一列公共点权 $w_1,\ldots,w_n$。所有计算在有限域 $\mathbb F_{998244353}$ 中进行。
 
 树 $T$ 的加权拉普拉斯矩阵 $L_T$ 按下述方法构造。初始为全零矩阵。每条边 $(u,v)$ 权为 $a$，在 $(u,u),(v,v)$ 各加 $a$，在 $(u,v),(v,u)$ 各减 $a$。
 
-取一列独立均匀的随机符号 $\varepsilon_i\in\{-1,1\}$。记 $D=\operatorname{diag}(\varepsilon_1,\ldots,\varepsilon_n)$，$W=\operatorname{diag}(w_1,\ldots,w_n)$。定义形式多项式
+取一列独立均匀的随机符号 $\varepsilon_i\in\lbrace -1,1\rbrace$。记 $D=\mathrm{diag}(\varepsilon_1,\ldots,\varepsilon_n)$，$W=\mathrm{diag}(w_1,\ldots,w_n)$。定义形式多项式
 
 $$
 F(t)=\mathbb E_{\varepsilon}\left[

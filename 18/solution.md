@@ -9,7 +9,7 @@
 记 $L_{\bar S}$ 为同时删去 $S$ 对应行列后的主子矩阵，空矩阵行列式取 1。按列的多线性展开，选择对角扰动的列集为 $S$，这些列强制占用同编号的行，故
 
 $$
-\det(L+t\operatorname{diag}(z))
+\det(L+t\mathrm{diag}(z))
 =\sum_{S\subseteq V}t^{|S|}\det L_{\bar S}\prod_{i\in S}z_i.
 $$
 
@@ -23,7 +23,7 @@ $$
 
 ## 二、用关联矩阵把主子式变成断边
 
-任意定向树边，令 $M$ 为点边关联矩阵，每列在两个端点处分别为 $1,-1$。删去 $i,j$ 两行得 $R$。对 $R\operatorname{diag}(a)R^\top$ 作 Cauchy–Binet 展开，
+任意定向树边，令 $M$ 为点边关联矩阵，每列在两个端点处分别为 $1,-1$。删去 $i,j$ 两行得 $R$。对 $R\mathrm{diag}(a)R^\top$ 作 Cauchy–Binet 展开，
 
 $$
 K_T(i,j)=\sum_{|S|=n-2}\det(R_{:,S})^2\prod_{e\in S}a_e.
