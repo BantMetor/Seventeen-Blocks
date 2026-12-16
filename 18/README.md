@@ -11,11 +11,11 @@
 
 树 $T$ 的加权拉普拉斯矩阵 $L_T$ 按下述方法构造。初始为全零矩阵。每条边 $(u,v)$ 权为 $a$，在 $(u,u),(v,v)$ 各加 $a$，在 $(u,v),(v,u)$ 各减 $a$。
 
-取一列独立均匀的随机符号 $\varepsilon_i\in\lbrace -1,1\rbrace$。记 $D=\mathrm{diag}(\varepsilon_1,\ldots,\varepsilon_n)$，$W=\mathrm{diag}(w_1,\ldots,w_n)$。定义形式多项式
+取一列独立均匀的随机符号 $\varepsilon_i\in\lbrace -1,1\rbrace$。记 $D=\mathrm{diag}(\varepsilon_1,\ldots,\varepsilon_n)$， $W=\mathrm{diag}(w_1,\ldots,w_n)$。定义形式多项式
 
 $$
 F(t)=\mathbb E_{\varepsilon}\left[
-\det(L_X+tWD)\,\det(L_Y+tD)
+\det(L_X+tWD)\cdot\det(L_Y+tD)
 \right].
 $$
 
@@ -37,7 +37,7 @@ $$
 | 1 | 树 $X$ 上点 $i$ 到父亲的边权改为 $x$ | $2\le i\le n$ |
 | 2 | 树 $Y$ 上点 $i$ 到父亲的边权改为 $x$ | $2\le i\le n$ |
 
-$2\le n\le30000$，$1\le q\le30000$，$1\le p_i<i$。所有初始权和新权均在 $[0,998244352]$，**允许为零**。赋值持续生效，两棵树的拓扑始终不变。
+$2\le n\le30000$， $1\le q\le30000$， $1\le p_i<i$。所有初始权和新权均在 $[0,998244352]$，**允许为零**。赋值持续生效，两棵树的拓扑始终不变。
 
 ## 输出
 
