@@ -4,6 +4,15 @@ from pathlib import Path
 from itertools import combinations, product
 from collections import Counter
 
+names = ['', '最初', '第二', '第三', '第四', '第五', '第六', '第七', '第八', '第九', '第十', '十一', '十二', '十三', '十四', '十五', '十六', '十七']
+
+
+def problem_id(key):
+    if key in names:
+        return names.index(key)
+    return int(key)
+
+
 limits = {3: 200000, 5: 60000, 8: 100000, 9: 80000, 12: 150000,
           15: 120000, 16: 100000, 17: 80000}
 mask = (1 << 32) - 1
@@ -169,14 +178,14 @@ def case(t, seed, big=False):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("ids", nargs="*", type=int)
+    parser.add_argument("ids", nargs="*", type=problem_id)
     parser.add_argument("--rounds", type=int, default=50)
     parser.add_argument("--stress", type=int, help="seed for a full-size run")
     parser.add_argument("--reuse", type=Path, help="directory with 03.exe etc.")
     args = parser.parse_args()
     with tempfile.TemporaryDirectory() as tmp:
         for t in args.ids or limits:
-            folder = Path(f"{t:02d}")
+            folder = Path(names[t])
             exe = ((args.reuse or Path(tmp))/f"{t:02d}.exe").resolve()
             if not args.reuse:
                 subprocess.run(["g++", "-std=c++17", "-O2", folder/"std.cpp", "-o", exe], check=True)
@@ -190,8 +199,8 @@ if __name__ == "__main__":
                 if big:
                     expected = {3: 133333, 5: 40000, 9: 53333, 12: 37500}.get(t, limits[t])
                     assert len(values) == expected, (t, len(values), expected)
-                    print(t, round(elapsed, 3), "seconds", sum(values) & mask, flush=True)
+                    print(names[t], round(elapsed, 3), "seconds", sum(values) & mask, flush=True)
                 elif ref != values:
                     raise ValueError((t, seed, data, ref, values))
             if not big:
-                print(t, args.rounds+1, "OK", flush=True)
+                print(names[t], args.rounds+1, "OK", flush=True)

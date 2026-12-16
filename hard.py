@@ -1,7 +1,7 @@
 """Generate maximum-size tests with closed-form answers, using no reference executable."""
 import random
 import sys
-from check import limits, mask
+from check import limits, mask, problem_id
 
 
 def generate(t, seed, data, answers):
@@ -130,6 +130,6 @@ def generate(t, seed, data, answers):
 
 
 if __name__ == "__main__":
-    t = int(sys.argv[1])
+    t = problem_id(sys.argv[1])
     with open(f"{t:02d}.in", "w") as data, open(f"{t:02d}.out", "w") as answers:
         generate(t, int(sys.argv[2]) if len(sys.argv) > 2 else 17, data, answers)
