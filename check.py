@@ -185,7 +185,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
     with tempfile.TemporaryDirectory() as tmp:
         for t in args.ids or limits:
-            folder = Path(str(t))
+            folder = Path(f"{t:02d}")
             exe = ((args.reuse or Path(tmp))/f"{t:02d}.exe").resolve()
             if not args.reuse:
                 subprocess.run(["g++", "-std=c++17", "-O2", folder/"std.cpp", "-o", exe], check=True)
